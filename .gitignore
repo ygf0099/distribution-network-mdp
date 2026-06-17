@@ -1,0 +1,17 @@
+# MATLAB
+*.asv
+*.m~*
+*.mat
+*.fig
+*.png
+*.jpg
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# 临时文件
+/tmp/
+*.tmp
+~$*
